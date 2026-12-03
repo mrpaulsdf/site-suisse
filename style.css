@@ -458,3 +458,26 @@ tfoot th {
 tfoot td {
     font-weight: bold;
 }
+
+aside img {
+    width: 300px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+#main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#header {
+    border-bottom: solid 2px var(--green);
+}
