@@ -9,4 +9,4 @@ diego a fait:
  - modification et ajout d'un tableau
  - dernière modification de la page(...)
 2. **Une page sur l'hébergement à Genève**  
-
+- créatipon de la page
