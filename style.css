@@ -481,3 +481,7 @@ aside {
 #header {
     border-bottom: solid 2px var(--green);
 }
+
+#body p {
+    margin-bottom: 20px;
+}
