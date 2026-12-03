@@ -11,3 +11,4 @@ diego a fait:
 2. **Une page sur l'hébergement à Genève**  
 - créatipon de la page
 - réorganisation des pages (menu..)
+- remplissage et derniers détailles, modifications de la page
